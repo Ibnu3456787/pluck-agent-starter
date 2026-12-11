@@ -1,0 +1,46 @@
+[
+  {
+    "hook": "I tested the $5 serum everyone is lying about",
+    "score": 2.34,
+    "verdict": "viral",
+    "probabilities": {
+      "0": 0.016474147691901662,
+      "1": 0.09751366238048349,
+      "2": 0.41497463476696206,
+      "3": 0.4710375551606528
+    }
+  },
+  {
+    "hook": "Three ingredients your moisturizer should never have",
+    "score": 2,
+    "verdict": "strong",
+    "probabilities": {
+      "0": 0.042014388352231515,
+      "1": 0.20242149877732796,
+      "2": 0.47335656080859656,
+      "3": 0.282207552061844
+    }
+  },
+  {
+    "hook": "POV: your skincare routine is why your skin is angry",
+    "score": 1.83,
+    "verdict": "strong",
+    "probabilities": {
+      "0": 0.05895333886287667,
+      "1": 0.26012081053916314,
+      "2": 0.4704181923874028,
+      "3": 0.21050765821055736
+    }
+  },
+  {
+    "hook": "Stop buying bitter matcha",
+    "score": 1.62,
+    "verdict": "strong",
+    "probabilities": {
+      "0": 0.09743460626040758,
+      "1": 0.3344426598986111,
+      "2": 0.41766716196600695,
+      "3": 0.15045557187497455
+    }
+  }
+]

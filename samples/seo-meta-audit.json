@@ -1,0 +1,32 @@
+{
+    "url": "https://plucklive.com/",
+    "seoGeoScore": 76,
+    "grade": "B",
+    "title": {
+        "text": "Pluck | TikTok Shop Compliance Guard & 23 Ecommerce APIs",
+        "length": 56,
+        "ok": true
+    },
+    "description": {
+        "text": "Fix TikTok Shop US post-Dec 8 AHR violations, 31-day settlement holds, and SPS drops. Free 25-SKU Shopify scanner, Seller Center Appeal #1 & #2 generator, Chrome extension, and 23 x402/MCP APIs.",
+        "length": 194,
+        "ok": false
+    },
+    "canonical": null,
+    "h1Count": 1,
+    "hasViewport": true,
+    "hasOpenGraph": true,
+    "hasTwitterCard": true,
+    "jsonLdTypes": [
+        "SoftwareApplication",
+        "Offer"
+    ],
+    "hasLlmsTxt": true,
+    "robotsTxtFound": true,
+    "aiCrawlersBlocked": [],
+    "fixes": [
+        "Set meta description to 90-170 chars (currently 194).",
+        "Add <link rel=\"canonical\"> to consolidate ranking signals."
+    ],
+    "latencyMs": 61
+}
